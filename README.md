@@ -42,3 +42,11 @@ Design hierarchy: `de1soc_ov7670_top` instantiates `sys_pll`, `ov7670_config` (w
 
 - Colour output requires the undocumented register `0xB0 = 0x84`.
 
+## Possible future extensions
+
+- Full timing analysis and proper constraints across process, voltage and temperature.
+- External SDRAM, to buffer full 640x480 frames instead of QVGA.
+- More image filters.
+- Night vision: the sensor may be sensitive to infrared, so adding IR LEDs could allow imaging in the dark.
+- Use the design as a front end that streams frames to the HPS (dual-core ARM Cortex-A9), possibly running OpenCV on embedded Linux for object or scene recognition.
+
