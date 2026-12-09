@@ -38,9 +38,7 @@ Design hierarchy: `de1soc_ov7670_top` instantiates `sys_pll`, `ov7670_config` (w
 
 ![Live camera output on the VGA monitor](images/demo.png)
 
-## Notes
 
-- Colour output requires the undocumented register `0xB0 = 0x84`.
 
 ## Possible future extensions
 
@@ -49,4 +47,9 @@ Design hierarchy: `de1soc_ov7670_top` instantiates `sys_pll`, `ov7670_config` (w
 - More image filters.
 - Night vision: the sensor may be sensitive to infrared, so adding IR LEDs could allow imaging in the dark.
 - Use the design as a front end that streams frames to the HPS (dual-core ARM Cortex-A9), possibly running OpenCV on embedded Linux for object or scene recognition.
+
+
+## Notes
+
+- Colour output requires the undocumented register `0xB0 = 0x84`.
 
