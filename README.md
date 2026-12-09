@@ -18,7 +18,7 @@ Design hierarchy: `de1soc_ov7670_top` instantiates `sys_pll`, `ov7670_config` (w
 
 ![Simplified block diagram](images/block.png)
 
-## Hardware
+## Hardware and physical pin assigment
 
 - DE1-SoC board, Quartus Prime
 - OV7670 camera module (no FIFO), connected to **GPIO 1**
